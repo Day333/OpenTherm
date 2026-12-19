@@ -16,7 +16,7 @@ The `level*` tokens are retained for backward compatibility with released archiv
 
 - [S1–S5 benchmark results and provenance](RESULTS.md) — unified S1 evaluation code on the way
 - [S1 datasets: 11 source tasks (Google Drive folder)](https://drive.google.com/drive/folders/1WzjpOAgeua03F3iLodHlVbTsRhXn1lMA)
-- [S2–S5 datasets (~4.8 GB unpacked)](https://drive.google.com/file/d/1subkjTHCq-0aMEPBsUiakxYweIMQYG8g/view?usp=sharing)
+- [S2–S5 datasets (~4.8 GB unpacked)](https://drive.google.com/file/d/1QT2eei9bxHhKBwHeQZy-GZsSXloXDssb/view?usp=sharing)
 - [S2–S5 checkpoints (~27.5 GB)](https://drive.google.com/file/d/1dXtFyhiSo68NFZ-HwW6a3gmjdBfaJ_1-/view?usp=sharing)
 
 Unpack the S2–S5 data archive at the repository root; the checkpoint archive unpacks there as well, into `checkpoints/` and `results/`. No preprocessing is required for the released `.mat` files.
